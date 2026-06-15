@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Student Academic Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            <p class="portal-label">STUDENT ACADEMIC PORTAL</p>
+            <h2>Sign in to view your report</h2>
+            <p class="sub-text">Enter your credentials to access student reports. Switch to Admin for mark management.
+            </p>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab active" onclick="switchTab('student')">Student</button>
+                <button class="tab" onclick="switchTab('admin')">Admin</button>
+            </div>
+
+            <!-- Form -->
+            <div class="form-group">
+                <label>Registration Number</label>
+                <input type="text" id="regNo" placeholder="IT001" />
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="••••••••••" />
+                <a href="#" class="forgot">Forgot Password?</a>
+            </div>
+
+            <button class="btn-signin" onclick="handleLogin()">Sign In</button>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+
+</html>
